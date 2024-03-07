@@ -14,4 +14,8 @@ This is the design I want keep as a guideline for building the form. I specifica
 
 ![form](https://github.com/lynnwolters/browser-technologies-lynnwolters/assets/47858242/532c6f75-1b9a-44d6-89a3-1e9d73cbbf2d)
 
+## Testing 
+
+## Applying the feedback from the tests
+
 ## Breakdown sketch
