@@ -6,7 +6,7 @@ The first thing I wanted to do is get to know the structure of the PDF, write ou
 
 <img width="1261" alt="Scherm­afbeelding 2024-03-07 om 16 58 11" src="https://github.com/lynnwolters/browser-technologies-lynnwolters/assets/47858242/1bce8fb2-3061-43fe-bf59-739bc031cca0">
 
-I made a Pinterest board with some UI/UX do' and don'ts in designing forms and read some articles (see sources in wiki). Then I applied the knowledge when I was transforming the PDF to an user interface.
+I made a Pinterest board with some UI/UX do' and don'ts in designing forms and read some articles (see sources in this Wiki). Then I applied the knowledge when I was transforming the PDF to an user interface.
 
 ## A quick design
 
