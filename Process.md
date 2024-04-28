@@ -1,21 +1,15 @@
 # Week 1
 
-## Research & inspiration
+## Onderzoek & inspiratie
 
-The first thing I wanted to do is get to know the structure of the PDF, write out all the functions that are needed and get some inspiration on how to design / build those structures and functionalities:
+Het eerste wat ik wilde doen, is de structuur van de PDF leren kennen, alle benodigde functies opschrijven en wat inspiratie opdoen over hoe deze structuren en functionaliteiten ontworpen en gebouwd kunnen worden.
 
 <img width="1261" alt="Scherm­afbeelding 2024-03-07 om 16 58 11" src="https://github.com/lynnwolters/browser-technologies-lynnwolters/assets/47858242/1bce8fb2-3061-43fe-bf59-739bc031cca0">
 
-I made a Pinterest board with some UI/UX do' and don'ts in designing forms and read some articles (see sources in this Wiki). Then I applied the knowledge when I was transforming the PDF to an user interface.
+Ik heb een Pinterest board gemaakt met enkele UI/UX do's en don'ts bij het ontwerpen van formulieren en artikelen gelezen (zie bronnen in deze Wiki). Vervolgens heb ik deze kennis toegepast toen ik de PDF omzette naar een gebruikersinterface.
 
-## A quick design
+## Design
 
-This is the design I want keep as a guideline for building the form. I specifically designed it so it can be build in HTML and CSS, and even without CSS when needed. I split up the chapters to pages, and each paragraph has it's own section which are each separated by lines. This way it's very clear and understandable for the user to navigate trough the form. There is also an indication in which chapter you are and when you choose 'no' at the radio buttons the rest of the section will be disabled. Each required question will have an '*' symbol behind it to indicate that the question needs to be filled in. When an input field is wrong you will get a red border around it and when it's right a green border. Last but not least I made sure that all the input fields and questions who belong together are read left to right and when it's a different input field that doesn't belong there it will be on a new line.
+Dit is het ontwerp dat ik als richtlijn wil gebruiken voor het bouwen van het formulier. Ik heb het specifiek ontworpen zodat het in HTML en CSS kan worden gebouwd, en zelfs zonder CSS indien nodig. Ik heb de hoofdstukken verdeeld over pagina's, en elk paragraaf heeft zijn eigen sectie die is gescheiden door lijnen. Op deze manier is het voor de gebruiker heel duidelijk en begrijpelijk om door het formulier te navigeren. Er wordt ook aangegeven in welk hoofdstuk je je bevindt en wanneer je 'nee' kiest bij de radiobuttons, zal de rest van de sectie worden uitgeschakeld. Elke verplichte vraag zal een '*' symbool erachter hebben om aan te geven dat de vraag moet worden ingevuld. Wanneer een invoerveld fout is, krijg je een rode rand eromheen en wanneer het goed is, een groene rand. Tot slot heb ik ervoor gezorgd dat alle invoervelden en vragen die bij elkaar horen van links naar rechts worden gelezen en wanneer het een ander invoerveld is dat er niet bij hoort, zal dit op een nieuwe regel staan.
 
 ![form](https://github.com/lynnwolters/browser-technologies-lynnwolters/assets/47858242/532c6f75-1b9a-44d6-89a3-1e9d73cbbf2d)
-
-## Testing 
-
-## Applying the feedback from the tests
-
-## Breakdown sketch
