@@ -1,1 +1,1 @@
-Welkom bij de BT-lynnwolters wiki!
+Welkom bij mijn Browser Technologies wiki!
