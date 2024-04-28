@@ -1,1 +1,1 @@
-- https://designlab.com/blog/form-ui-design-best-practices (do's and dont's on designing a form)
+- https://designlab.com/blog/form-ui-design-best-practices (do's en dont's bij het designen van een form)
