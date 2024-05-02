@@ -1,5 +1,3 @@
-# Proces
-
 ## Onderzoek & inspiratie
 
 Het eerste wat ik wilde doen, is de structuur van de PDF leren kennen, alle benodigde functies opschrijven en wat inspiratie opdoen over hoe deze structuren en functionaliteiten ontworpen en gebouwd kunnen worden.
